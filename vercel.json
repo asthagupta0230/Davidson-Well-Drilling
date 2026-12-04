@@ -1,0 +1,10 @@
+{
+  "rewrites": [
+    { "source": "/services", "destination": "/" },
+    { "source": "/our-work", "destination": "/" },
+    { "source": "/about", "destination": "/" },
+    { "source": "/faqs", "destination": "/" },
+    { "source": "/products", "destination": "/" },
+    { "source": "/(.*)", "destination": "/" }
+  ]
+}

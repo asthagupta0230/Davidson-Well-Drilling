@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://davidsonwelldrillingdev.vercel.app/sitemap.xml
